@@ -1,0 +1,11 @@
+@page "/"
+@attribute [Authorize]
+@inject NavigationManager Navegacion
+
+@* El inicio abre la primera pestaña, Monitoreo de acceso, que tienen los dos roles (#71). *@
+@code {
+    protected override void OnInitialized()
+    {
+        Navegacion.NavigateTo("/carril", replace: true);
+    }
+}
